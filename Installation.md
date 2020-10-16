@@ -13,4 +13,4 @@ Welcome to CGUI's Installation page!
 
 ### 5 - In the previous dialog, click "OK".
 
-#### That's it! Head over to our [Usage]( ) page to see how to use CGUI.
+#### That's it! Head over to our [Usage](https://github.com/sudopigeek/CGUI/wiki/Usage) page to see how to use CGUI.
