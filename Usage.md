@@ -134,4 +134,43 @@ namespace cguitest
 }
 ```
 
+#### The Button control has an event that fires when the user presses Enter/Return while it has focus. To use it, create a button and make a event method called Btn_OnEnter, then link it to the Buttons' OnEnter event, like so:
+
+```c#
+using System;
+using CGUI;
+using Sys = Cosmos.System;
+using System.Drawing;
+
+namespace cguitest
+{
+    public class Kernel : Sys.Kernel
+    {
+        VGADriver driver;
+        protected override void BeforeRun()
+        {
+            driver = new VGADriver();
+        }
+
+        protected override void Run()
+        {
+            Label label = new Label("Text", 10, 10);
+            Button btn = new Button("Enter", 50, 50);
+            btn.OnEnter += Btn_OnEnter;
+            Screen s = new Screen();
+            s.Controls.Add(label);
+            s.Controls.Add(btn);
+            driver.RenderScreen(s);
+        }
+
+        private void Btn_OnEnter(object sender, EventArgs e)
+        {
+            
+        }
+    }
+}
+```
+
+#### Then you can put whatever you want to run in the event method, such as changing the label's text or creating and rendering a whole new screen. 
+
 #### This walkthrough is just scratching the surface on CGUI's features; look through CGUI's XML documentation in Visual Studio for more!
