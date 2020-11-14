@@ -173,4 +173,4 @@ namespace cguitest
 
 #### Then you can put whatever you want to run in the event method, such as changing the label's text or creating and rendering a whole new screen. 
 
-#### This walkthrough is just scratching the surface on CGUI's features; look through CGUI's XML documentation in Visual Studio for more!
+#### This walkthrough is just scratching the surface on CGUI's features; explore CGUI's docs on the right or look through the XML documentation in Visual Studio for more!
