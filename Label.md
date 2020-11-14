@@ -1,5 +1,4 @@
-The Label control is for displaying text on the screen. This control is relatively complex, but is very flexible.
-To begin, create an instance:
+The Label control is for displaying text on the screen.  To begin, create an instance:
 ```c#
 Label label = new Label("Label Text", Color.White, 50, 50);
 ```
