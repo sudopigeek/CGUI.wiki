@@ -1,6 +1,7 @@
-The Picture control is self-explanatory; it renders an image. First, create an instance:
+The Picture control is self-explanatory; it renders an image. To use it, we first create a bitmap instance and then pass it to the Picture:
 ```c#
-Picture picture = new Picture(Image.FromFile(...), 30, 30);
+Bitmap bitmap = new Bitmap("somefile.bmp");
+Picture picture = new Picture(bitmap, 30, 30);
 ```
 The Picture control has two properties:
 * Image { get; set; } Gets or sets the image.
