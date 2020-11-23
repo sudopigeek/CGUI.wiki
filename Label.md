@@ -21,3 +21,30 @@ Label label = new Label("First Line\nSecond Line", Color.White, 50, 50);
 // OR
 label.Update("First Line\nSecond Line");
 ```
+## Sample Project:
+```c#
+using CGUI;
+using Sys = Cosmos.System;
+using System.Drawing;
+
+namespace cguitest
+{
+    public class Kernel : Sys.Kernel
+    {
+        VGADriver driver;
+        protected override void BeforeRun()
+        {
+            driver = new VGADriver();
+        }
+        protected override void Run()
+        {
+            Screen s = new Screen();
+            Label label = new Label("This is a label.", 20, 20);
+            s.Controls.Add(label);
+            driver.RenderScreen(s);
+        }
+    }
+}
+```
+## Output:
+![Label](https://github.com/sudopigeek/CGUI/blob/main/label.jpg?raw=true)
