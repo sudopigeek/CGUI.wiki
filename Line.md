@@ -19,7 +19,6 @@ line.Update();
 ## Sample project:
 
 ```c#
-using System;
 using CGUI;
 using Sys = Cosmos.System;
 using System.Drawing;
@@ -40,7 +39,6 @@ namespace cguitest
             Line line = new Line(Color.White, 10, 10, 100, 100);           
             s.Controls.Add(line);
             driver.RenderScreen(s);
-
         }
     }
 }
