@@ -15,3 +15,29 @@ Like the Line control, you can also change its color and call the update method:
 rectangle.Color = Color.Blue;
 rectangle.Update();
 ```
+## Sample Project:
+```c#
+using CGUI;
+using Sys = Cosmos.System;
+using System.Drawing;
+
+namespace cguitest
+{
+    public class Kernel : Sys.Kernel
+    {
+        VGADriver driver;
+        protected override void BeforeRun()
+        {
+            driver = new VGADriver();
+        }
+
+        protected override void Run()
+        {
+            Screen s = new Screen();
+            CGUI.Rectangle rect = new CGUI.Rectangle(50, 50, 250, 200, Color.Blue);
+            s.Controls.Add(rect);
+            driver.RenderScreen(s);
+        }
+    }
+}
+```
