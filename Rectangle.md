@@ -34,7 +34,7 @@ namespace cguitest
         protected override void Run()
         {
             Screen s = new Screen();
-            CGUI.Rectangle rect = new CGUI.Rectangle(50, 50, 250, 200, Color.Blue);
+            CGUI.Rectangle rect = new CGUI.Rectangle(50, 50, 120, 200, Color.Blue);
             s.Controls.Add(rect);
             driver.RenderScreen(s);
         }
