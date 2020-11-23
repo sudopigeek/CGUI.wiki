@@ -15,3 +15,34 @@ You can also change the line's color:
 line.Color = Color.Green;
 line.Update();
 ```
+
+## Sample project:
+
+```c#
+using System;
+using CGUI;
+using Sys = Cosmos.System;
+using System.Drawing;
+
+namespace cguitest
+{
+    public class Kernel : Sys.Kernel
+    {
+        VGADriver driver;      
+        protected override void BeforeRun()
+        {
+            driver = new VGADriver();
+        }
+
+        protected override void Run()
+        {
+            Screen s = new Screen();
+            Line line = new Line(Color.White, 10, 10, 100, 100);           
+            s.Controls.Add(line);
+            driver.RenderScreen(s);
+
+        }
+    }
+}
+
+```
