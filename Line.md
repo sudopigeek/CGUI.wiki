@@ -44,3 +44,7 @@ namespace cguitest
 }
 
 ```
+
+## Output:
+
+![ALT](https://github.com/sudopigeek/CGUI/blob/main/line.jpg)
