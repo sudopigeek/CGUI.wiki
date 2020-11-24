@@ -16,3 +16,31 @@ As of CGUI version 1.2.0, the TextBox control has three events:
 * OnDelete : Raised when a character is deleted from the textbox.
 * OnKeyPress : Raised when a character is entered into the textbox, and returns the character entered in the 'sender' object.
 * OnLimit : Raised when the user attempts to enter or delete characters outside of the textbox's character limit.
+
+## Sample Project:
+```c#
+using CGUI;
+using Sys = Cosmos.System;
+using System.Drawing;
+
+namespace cguitest
+{
+    public class Kernel : Sys.Kernel
+    {
+        VGADriver driver;
+        protected override void BeforeRun()
+        {
+            driver = new VGADriver();
+        }
+        protected override void Run()
+        {
+            Screen s = new Screen();
+            TextBox tbox = new TextBox(15, 100, 100);
+            s.Controls.Add(tbox);
+            driver.RenderScreen(s);
+        }
+    }
+}
+```
+## Output:
+![textbox](https://github.com/sudopigeek/CGUI/blob/main/textbox.jpg?raw=true)
