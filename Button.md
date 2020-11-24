@@ -10,3 +10,30 @@ The Button control has four properties:
 
 The Button control also has a "click" event:
 * OnEnter : Raised when the user presses the enter/return key.
+## Sample Project:
+```c#
+using CGUI;
+using Sys = Cosmos.System;
+using System.Drawing;
+
+namespace cguitest
+{
+    public class Kernel : Sys.Kernel
+    {
+        VGADriver driver;
+        protected override void BeforeRun()
+        {
+            driver = new VGADriver();
+        }
+        protected override void Run()
+        {
+            Screen s = new Screen();
+            Button button = new Button("Enter", 80, 80);
+            s.Controls.Add(button);
+            driver.RenderScreen(s);
+        }
+    }
+}
+```
+## Output:
+![button](https://github.com/sudopigeek/CGUI/blob/main/button.jpg?raw=true)
