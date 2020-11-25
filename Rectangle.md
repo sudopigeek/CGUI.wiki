@@ -42,4 +42,4 @@ namespace cguitest
 }
 ```
 ## Output:
-![rectangle](https://github.com/sudopigeek/CGUI/blob/main/rectangle.jpg?raw=true)
+![rectangle](http://github.ferrelltechnology.com/cgui/rectangle.jpg)
