@@ -47,4 +47,4 @@ namespace cguitest
 
 ## Output:
 
-![ALT](https://github.com/sudopigeek/CGUI/blob/main/line.jpg)
+![ALT](http://github.ferrelltechnology.com/cgui/line.jpg)
