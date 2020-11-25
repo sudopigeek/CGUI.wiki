@@ -47,4 +47,4 @@ namespace cguitest
 }
 ```
 ## Output:
-![Label](https://github.com/sudopigeek/CGUI/blob/main/label.jpg?raw=true)
+![Label](http://github.ferrelltechnology.com/cgui/label.jpg)
