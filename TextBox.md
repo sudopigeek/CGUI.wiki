@@ -43,4 +43,4 @@ namespace cguitest
 }
 ```
 ## Output:
-![textbox](https://github.com/sudopigeek/CGUI/blob/main/textbox.jpg?raw=true)
+![textbox](http://github.ferrelltechnology.com/cgui/textbox.jpg)
