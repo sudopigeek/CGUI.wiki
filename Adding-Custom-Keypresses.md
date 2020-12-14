@@ -1,4 +1,4 @@
-Custom keypresses are useful if you want to run something when a specific key or combination of keys are pressed. Below is an example:
+Custom keypresses are useful if you want to run something when a specific key or combination of keys are pressed. Below is an example for creating a custom keypress for a textbox:
 ```c#
 using System;
 using CGUI;
