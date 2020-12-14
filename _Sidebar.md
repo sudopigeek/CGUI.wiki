@@ -7,3 +7,4 @@
 * [TextBox](https://github.com/sudopigeek/CGUI/wiki/TextBox)
 * [Button](https://github.com/sudopigeek/CGUI/wiki/Button)
 ### Tutorials:
+* [Adding Custom Keypresses](https://github.com/sudopigeek/CGUI/wiki/Adding-Custom-Keypresses)
